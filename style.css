@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #567C5A;
+    display: flex;
+    padding: 2vw;
+    align-items: center;
+    gap: 5vw;
+    flex-direction: column;
+}
+
+.logo {
+    display: flex;
+    color: white;
+    text-align: center;
+}
+
+.logo img {
+    width: 70px;
+    height: auto;
+}
+
+.header-title {
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    font-size: 114px;
+    text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+}
+
+header a {
+    background-color: white;
+    padding: 15px 30px;
+    border-radius: 2vw;
+    text-decoration: none;
+    font-weight: bold;
+    color: #48924F;
+    box-shadow: 0px 0px 2vw 2px rgba(0, 0, 0, 0.397);
+}
+
+.services {
+    display: flex;
+    padding: 5vw;
+    gap: 2vw;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title {
+    font-size: 3.333vw;
+    color: #828282;
+}
+
+.cards {
+    display: flex;
+    gap: 10vw;
+    justify-content: center;
+}  
+
+.cards img {
+    width: 20vw;
+    border-radius: 30px 30px 0px 0px;
+}
+
+.card {
+    display: flex;
+    width: 22.6%;
+    gap: 2vw;
+    flex-direction: column;
+}
