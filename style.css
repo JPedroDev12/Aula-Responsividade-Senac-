@@ -48,7 +48,7 @@ header a {
 .services {
     display: flex;
     padding: 5vw;
-    gap: 2vw;
+    gap: 5vw;
     flex-direction: column;
     align-items: center;
 }
@@ -60,8 +60,10 @@ header a {
 
 .cards {
     display: flex;
-    gap: 10vw;
     justify-content: center;
+    align-items: stretch;
+    gap: 3vw;
+    flex-wrap: wrap;
 }  
 
 .cards img {
@@ -70,8 +72,101 @@ header a {
 }
 
 .card {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 300px;
     display: flex;
-    width: 22.6%;
-    gap: 2vw;
     flex-direction: column;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card .text {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.title-text {
+    font-weight: bold;
+    color: #0D4D14;
+}
+
+.help {
+    color: #6CB981;
+    background-color: white;
+    padding: 1.2vw 3vw;
+    border-radius: 2vw;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.205);
+}
+
+.texts-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5vw;
+    background-color: #567C5A;
+    padding: 5vw;
+}
+
+.texts {
+    display: flex;
+    justify-content: center;
+    color: white;
+    gap: 10vw;
+}
+
+.text-info {
+    width: 20%;
+    text-align: center;
+}
+
+.testymonials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2vw;
+    padding: 5vw;
+}
+
+.persons-card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4vw;
+}
+
+.person-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    border: 2px solid #6CB981;
+    border-radius: 25px;
+    padding: 20px;
+    width: 450px;
+}
+
+.person-card img {
+    border-radius: 100%;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.infos {
+    display: flex;
+    flex-direction: column;
+    padding: 5vw;
+}
+
+footer {
+    background-color: #324B29;
+    padding: 3vw;
 }

@@ -1,0 +1,119 @@
+@media (max-width: 1200px) {
+    .header-title {
+        font-size: 8vw;
+    }
+
+    .card img {
+        width: 100%;       
+        height: 200px;     
+        object-fit: cover;   
+        border-radius: 20px 20px 0 0; 
+        display: block;  
+    }
+
+    .texts {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .text-info {
+        width: 80%;
+    }
+}
+
+@media (max-width: 1024px) {
+    .header-title {
+        font-size: 8vw;
+    }
+
+    .card img {
+        width: 100%;       
+        height: 200px;     
+        object-fit: cover;   
+        border-radius: 20px 20px 0 0; 
+        display: block;  
+    }
+
+    .texts {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .text-info {
+        width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        gap: 4vw;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card img {
+        width: 100%;       
+        height: 200px;     
+        object-fit: cover;   
+        border-radius: 20px 20px 0 0; 
+        display: block;  
+    }
+
+    .logo {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header-title {
+        font-size: 10vw;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .person-card {
+        width: 90%;
+    }
+
+    .infos {
+        flex-direction: column;
+    }
+
+    .title {
+        font-size: 6vw;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header-title {
+        font-size: 12vw;
+    }
+
+    .help {
+        font-size: 4vw;
+        padding: 3vw 5vw;
+    }
+
+    .card .text {
+        font-size: 4vw;
+    }
+
+    .person-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .person-card img {
+        margin-bottom: 10px;
+    }
+}
